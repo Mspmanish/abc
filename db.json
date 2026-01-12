@@ -1,0 +1,142 @@
+{
+  "products": [
+    {
+      "id": "10",
+      "title": "Classic Blue Baseball Cap",
+      "price": 86,
+      "description": "Top off your casual look with our Classic Blue Baseball Cap, made from high-quality materials for lasting comfort. Featuring a timeless six-panel design with a pre-curved visor, this adjustable cap offers both style and practicality for everyday wear.",
+      "category": {
+        "id": 1,
+        "name": "Clothes",
+        "slug": "clothes",
+        "image": "https://i.imgur.com/QkIa5tT.jpeg"
+      },
+      "images": [
+        "https://i.imgur.com/wXuQ7bm.jpeg",
+        "https://i.imgur.com/BZrIEmb.jpeg",
+        "https://i.imgur.com/KcT6BE0.jpeg"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Classic Red Baseball Cap",
+      "price": 35,
+      "description": "Bright red cap with adjustable strap and curved visor.",
+      "category": {
+        "id": 1,
+        "name": "Clothes",
+        "slug": "clothes"
+      },
+      "images": [
+        "https://i.imgur.com/cBuLvBi.jpeg"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Classic White Tee - Timeless Style and Comfort",
+      "price": 73,
+      "description": "Soft cotton tee with a modern fit. Everyday essential.",
+      "category": {
+        "id": 1,
+        "name": "Clothes",
+        "slug": "clothes"
+      },
+      "images": [
+        "https://i.imgur.com/Y54Bt8J.jpeg"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Sleek White & Orange Wireless Gaming Controller",
+      "price": 69,
+      "description": "Ergonomic wireless controller with long battery life.",
+      "category": {
+        "id": 2,
+        "name": "Electronics",
+        "slug": "electronics"
+      },
+      "images": [
+        "https://i.imgur.com/ZANVnHE.jpeg"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Sleek Wireless Headphone & Inked Earbud Set",
+      "price": 44,
+      "description": "Combo pack: over-ear headphones plus in-ear earbuds.",
+      "category": {
+        "id": 2,
+        "name": "Electronics",
+        "slug": "electronics"
+      },
+      "images": [
+        "https://i.imgur.com/yVeIeDa.jpeg"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Sleek Comfort-Fit Over-Ear Headphones",
+      "price": 28,
+      "description": "Lightweight over-ear headphones with rich sound.",
+      "category": {
+        "id": 2,
+        "name": "Electronics",
+        "slug": "electronics"
+      },
+      "images": [
+        "https://i.imgur.com/SolkFEB.jpeg"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Demo User",
+      "email": "demo@demo.com",
+      "password": "demo123"
+    },
+    {
+      "id": "2",
+      "name": "shivam",
+      "email": "shivam@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "3",
+      "name": "Manish",
+      "email": "manish@gmail.com",
+      "password": "1123456"
+    },
+    {
+      "id": "4",
+      "name": "Henry",
+      "email": "henry@gmail.com",
+      "password": "Hsheh"
+    },
+    {
+      "id": "5",
+      "name": "Firebase User (example)",
+      "email": "firebaseuser@example.com",
+      "firebaseUid": "sample-firebase-uid-123"
+    },
+    {
+      "id": "c52e",
+      "name": "Ramans",
+      "email": "ramans@gmail.com",
+      "password": "123456",
+      "image": "file:///data/user/0/com.simplefigma/cache/rn_image_picker_lib_temp_86414c90-7b17-415c-8939-2eda64b79678.jpg"
+    }
+  ],
+  "favorites": [
+    {
+      "id": "1",
+      "userId": 1,
+      "productId": 11
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "productId": 20
+    }
+  ]
+}
